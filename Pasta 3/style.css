@@ -259,6 +259,22 @@ footer p {
 
 @media (max-width: 700px) {
 
+    #lista-de-espera {
+        padding: 25px 20px;
+    }
+    
+    .form-lista-espera label {
+        font-size: 20px;
+    }
+    
+    .form-lista-espera input {
+        font-size: 18px;
+    }
+    
+    .form-lista-espera button {
+        font-size: 21px;
+    }
+
     header h1 {
         font-size: 45px;
     }
@@ -313,3 +329,123 @@ footer p {
         font-size: 12px;
     }
 }
+
+/* ===== LISTA DE ESPERA ===== */
+
+#lista-de-espera {
+    max-width: 600px;
+    margin: 20px auto;
+
+    padding: 45px;
+
+    background-color: rgba(5, 35, 50, 0.88);
+
+    border: 1px solid rgba(120, 205, 225, 0.45);
+    border-radius: 15px;
+
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.35);
+}
+
+#lista-de-espera h2 {
+    color: #8de5f5;
+    margin-bottom: 15px;
+}
+
+#lista-de-espera p {
+    color: #d5eef5;
+    margin-bottom: 30px;
+}
+
+
+/* FORMULÁRIO */
+
+.form-lista-espera {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: left;
+}
+
+.form-lista-espera div {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-lista-espera label {
+    font-size: 22px;
+
+    margin-bottom: 8px;
+
+    color: #b5dce7;
+}
+
+
+/* CAMPOS */
+
+.form-lista-espera input {
+    width: 100%;
+
+    padding: 15px;
+
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 20px;
+
+    color: white;
+
+    background-color: rgba(3, 25, 38, 0.9);
+
+    border: 1px solid rgba(120, 205, 225, 0.45);
+    border-radius: 8px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.form-lista-espera input::placeholder {
+    color: #78929c;
+}
+
+.form-lista-espera input:focus {
+    border-color: #8de5f5;
+
+    box-shadow: 0 0 12px rgba(141, 229, 245, 0.3);
+}
+
+
+/* BOTÃO */
+
+.form-lista-espera button {
+    margin-top: 10px;
+
+    padding: 15px;
+
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 24px;
+
+    color: #062536;
+
+    background-color: #8de5f5;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.form-lista-espera button:hover {
+    background-color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(141, 229, 245, 0.25);
+}
+
+.form-lista-espera button:active {
+    transform: translateY(0);
+}
+

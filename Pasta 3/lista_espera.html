@@ -4,17 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="style.css">
+
     <title>ABYSSAL — Explore o Desconhecido</title>
+
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
-        </style>
+    </style>
 </head>
 
 <body>
 
     <header>
         <img src="imagem/imagem1.jpg" alt="Logo ABYSSAL">
+
         <h1>Abyssal</h1>
         <p>Explorando o desconhecido</p>
     </header>
@@ -26,11 +30,69 @@
     </nav>
 
     <main>
+        <section id="lista-de-espera">
 
+            <h2>Entre na lista de espera</h2>
+
+            <p>
+                Seja avisado assim que o Dungeons Delvers for lançado —
+                sem spam, só o essencial.
+            </p>
+
+            <form action="#" method="post" class="form-lista-espera">
+
+                <div>
+                    <label for="nome">Nome</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="email">E-mail</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+
+                <div class="campo">
+                    <label for="telefone">Número</label>
+                
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="(21) 90000-0000"
+                        pattern="\(?\d{2}\)?\s?\d{5,4}\-?d{4}"
+                        required
+                    >
+                </div>
+
+                <button type="submit">
+                    Entrar na lista de espera
+                </button>
+
+            </form>
+
+        </section>
     </main>
 
     <footer>
-        <p>ABYSSAL — Explore o Desconhecido - Todos os direitos reservados 2026</p>
+        <p>
+            ABYSSAL — Explore o Desconhecido -
+            Todos os direitos reservados 2026
+        </p>
     </footer>
 
 </body>
