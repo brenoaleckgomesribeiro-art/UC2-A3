@@ -449,3 +449,124 @@ footer p {
     transform: translateY(0);
 }
 
+/* SELECT */
+
+.form-lista-espera select {
+    width: 100%;
+    padding: 15px;
+
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 20px;
+
+    color: white;
+    background-color: rgba(3, 25, 38, 0.9);
+
+    border: 1px solid rgba(120, 205, 225, 0.45);
+    border-radius: 8px;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.form-lista-espera select:focus {
+    border-color: #8de5f5;
+    box-shadow: 0 0 12px rgba(141, 229, 245, 0.3);
+}
+
+.form-lista-espera select option {
+    color: white;
+    background-color: #062536;
+}
+
+/* RADIO - EXPERIÊNCIA */
+
+.form-lista-espera fieldset {
+    border: 1px solid rgba(120, 205, 225, 0.45);
+    border-radius: 10px;
+    padding: 20px;
+
+    background-color: rgba(3, 25, 38, 0.5);
+}
+
+.form-lista-espera legend {
+    color: #8de5f5;
+    font-size: 22px;
+    padding: 0 10px;
+}
+
+.form-lista-espera fieldset label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 12px;
+    color: #d5eef5;
+}
+
+.form-lista-espera fieldset input[type="radio"] {
+    width: auto;
+    accent-color: #8de5f5;
+    cursor: pointer;
+}
+/* FIELDSET */
+
+fieldset {
+    border: 1px solid rgba(120, 205, 225, 0.45);
+    border-radius: 10px;
+    padding: 20px;
+    background-color: rgba(3, 25, 38, 0.5);
+}
+
+legend {
+    color: #8de5f5;
+    padding: 0 10px;
+    font-size: 24px;
+}
+
+/* CHECKBOX */
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.check input {
+    width: auto;
+}
+
+/* TEXTAREA */
+
+.form-lista-espera textarea {
+    width: 100%;
+    padding: 15px;
+
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 20px;
+
+    color: white;
+    background-color: rgba(3, 25, 38, 0.9);
+
+    border: 1px solid rgba(120, 205, 225, 0.45);
+    border-radius: 8px;
+
+    resize: vertical;
+    outline: none;
+}
+
+.form-lista-espera textarea:focus {
+    border-color: #8de5f5;
+    box-shadow: 0 0 12px rgba(141, 229, 245, 0.3);
+}
+
+/* BOTÃO LIMPAR */
+
+.botao-secundario {
+    background-color: transparent;
+    color: #8de5f5;
+    border: 1px solid #8de5f5;
+}
